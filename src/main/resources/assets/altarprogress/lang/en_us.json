@@ -1,0 +1,8 @@
+{
+  "altarprogress.screen.title": "Move the altar bar",
+  "altarprogress.screen.hint": "Drag the bar where you want it, then click Apply",
+  "altarprogress.screen.locked": "Locked in place. Click OK to finish",
+  "altarprogress.screen.apply": "Apply",
+  "altarprogress.screen.move": "Move again",
+  "altarprogress.screen.ok": "OK"
+}

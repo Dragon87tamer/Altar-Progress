@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="altarprogress"
+version="1.0.0"
+displayName="Altar Progress"
+authors="dragon87tamer"
+# Client-side only: servers don't need it, and it won't stop you joining one.
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Shows a progress bar for Blood Magic's Blood Altar while you look at it.
+Use /altarbar to move it.
+'''
+
+[[dependencies.altarprogress]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.altarprogress]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.altarprogress]]
+modId="bloodmagic"
+mandatory=true
+versionRange="[3.3,)"
+ordering="AFTER"
+side="CLIENT"
