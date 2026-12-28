@@ -16,7 +16,7 @@ Type `/altarbar`, drag the bar, click **Apply** to save and lock it, then **OK**
 
 ## Requirements
 
-Minecraft 1.20.1, Forge 47+, Blood Magic 3.3+. Made for the Project Infinity 0.1 modpack.
+Minecraft 1.20.1, Forge 47+, Blood Magic 3.3+.
 
 ## Licence
 
