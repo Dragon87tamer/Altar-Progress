@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="altarprogress"
-version="1.0.0"
+version="1.1.0"
 displayName="Altar Progress"
 authors="dragon87tamer"
 # Client-side only: servers don't need it, and it won't stop you joining one.

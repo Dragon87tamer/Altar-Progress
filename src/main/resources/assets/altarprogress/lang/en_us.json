@@ -1,8 +1,15 @@
 {
-  "altarprogress.screen.title": "Move the altar bar",
-  "altarprogress.screen.hint": "Drag the bar where you want it, then click Apply",
+  "altarprogress.screen.title": "Move the altar boxes",
+  "altarprogress.screen.hint": "Drag either box where you want it, then click Apply",
   "altarprogress.screen.locked": "Locked in place. Click OK to finish",
   "altarprogress.screen.apply": "Apply",
   "altarprogress.screen.move": "Move again",
-  "altarprogress.screen.ok": "OK"
+  "altarprogress.screen.ok": "OK",
+  "altarprogress.pin.pinned": "Altar pinned to your screen",
+  "altarprogress.pin.unpinned": "Altar unpinned",
+  "altarprogress.pin.look": "Look at a Blood Altar to pin it",
+  "altarprogress.pin.empty": "Altar is empty",
+  "altarprogress.pin.done": "Done!",
+  "key.altarprogress.pin": "Pin / unpin altar",
+  "key.categories.altarprogress": "Altar Progress"
 }
